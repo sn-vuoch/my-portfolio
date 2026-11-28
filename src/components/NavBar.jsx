@@ -1,8 +1,8 @@
 import Logo from "../assets/dark.svg?react";
 function NavBar() {
   return (
-    <div className="nav-bar font-outfit px-25 py-3 flex justify-between items-center border-b border-gray-200 cursor-pointer">
-      <h1 className="text-lg font-bold">SN.</h1>
+    <div className="font-outfit px-35 py-3 flex justify-between items-center border-b border-gray-200">
+      <h1 className="text-lg font-bold">NRV.</h1>
       <ul className="flex gap-6">
         <li className="hover:underline hover:decoration-gray-300 hover:underline-offset-4">
           Home
