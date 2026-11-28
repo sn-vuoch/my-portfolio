@@ -5,7 +5,9 @@ function Hero({ className }) {
         <p className="uppercase text-blue-500 text-base font-semibold tracking-widest">
           Web | App Developer
         </p>
-        <h2 className="text-6xl w-100 font-bold">Hi, I'm Nara Vuoch.</h2>
+        <h2 className="text-6xl text-gray-950 w-100 font-bold">
+          Hi, I'm Nara Vuoch.
+        </h2>
         <h3 className="w-150 text-gray-600 text-xl">
           A full-stack developer and UX designer passionate about building fast,
           accessible, and beautiful digital products. Welcome to my portfolio.
