@@ -8,7 +8,7 @@ function App() {
       <NavBar />
 
       <main className=" flex-1 flex flex-col">
-        <Hero className="flex-50" />
+        <Hero className="flex-10" />
         <Footer className="flex-1" />
       </main>
     </div>
