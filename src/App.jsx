@@ -6,16 +6,27 @@ import Project from "./pages/Project";
 import Resume from "./pages/Resume";
 import Contact from "./pages/Contact";
 import { Route, Routes } from "react-router-dom";
+import { useState, useEffect } from "react";
 
 function App() {
+  const [isDark, setIsDark] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", isDark);
+  }, [isDark]);
+
+  const toggleTheme = () => {
+    setIsDark(!isDark);
+  };
+
   return (
-    <div className="min-h-screen flex flex-col">
-      <NavBar />
+    <div className="min-h-screen flex flex-col dark:bg-gray-950 dark:text-white transition-colors duration-300">
+      <NavBar isDark={isDark} toggleTheme={toggleTheme} />
       <Routes>
         <Route
           className=" flex-1 flex flex-col"
           path="/"
-          element={<Hero className="flex-10" />}
+          element={<Hero className="flex-10" isDark={isDark} />}
         />
         <Route
           className=" flex-1 flex flex-col"
