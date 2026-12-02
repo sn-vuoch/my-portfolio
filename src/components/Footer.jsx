@@ -1,7 +1,7 @@
 function Footer({ className }) {
   return (
     <div
-      className={`flex justify-between items-center font-outfit px-15 ${className} border-t border-gray-200 dark:border-gray-800`}
+      className={`flex justify-between items-center font-outfit px-15 h-12 border-t border-gray-200 dark:border-gray-800`}
     >
       <p className="text-sm text-gray-800 dark:text-gray-100">
         &copy; 2026 Srin Naravuoch. All rights reserved.
